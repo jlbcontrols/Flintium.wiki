@@ -60,7 +60,7 @@ If you'd like to contribute to this project and make it better, your help is ver
 * If changes have been made upstream since you created your fork, be sure to pull upstream changes into your local repository. Ensure you are on your local _master_ branch, and pull from _upstream_:  
 `git checkout master`  
 `git pull upstream master`  
-* Import gateway resources into your local Ignition Gateway (UDTs, instance tags, tag groups, roles, users). See the [README](https://github.com/jlbcontrols/Flintium/blob/master/README.md) for more info.  
+* Import gateway resources into your local Ignition Gateway (UDTs, instance tags, tag groups, roles, users). See the [README](https://github.com/jlbcontrols/Flintium/blob/master/README.md) for more info. Note: when importing instance tags, please delete all existing instance tags first. Not required for UDTs - existing UDTs are automatically deleted before import when using the [ExportImportTag Window](https://github.com/jlbcontrols/Flintium/wiki/Importing-&-Exporting-UDTs).
 
 ### Implement your changes
 * Create a new branch to work on. Branch from _master_.  
