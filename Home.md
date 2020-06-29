@@ -1,0 +1,30 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/46946127/83900821-f093c280-a727-11ea-9bd5-7f5cd4714d05.png" alt="Flintium"/><br/>
+</p> 
+
+Welcome to **Flintium** - An open-source library of Ignition® graphics and faceplates for the Rockwell Automation® Library of Process Objects Add-On Instructions.
+
+## Status
+Flintium is currently in development. In June 2020, this repository was made public to give all Ignition & Rockwell fans the opportunity to contribute. Significant changes are expected in the short term. When the library stabilizes, a version will be published on the Ignition Exchange.
+
+## What is Flintium For?
+Flintium provides Ignition UDTs and Vision templates that interface with Rockwell Automation's Library of Process Objects AOIs. The AOIs, in turn, are purpose-built to control common equipment used in process industries. Flintium is recommended to Ignition users who would like to take advantage of the highly configurable, and thoroughly tested AOI library. Ideal use case: Integrating Logix controlled processing equipment into a facility that uses Ignition SCADA.
+
+## What Problem Does Flintium Solve?
+There's a need for more open source libraries in the industrial automation community. Automation professionals waste an enormous amount of effort building and maintaining solutions to the same problems, which their peers have solved hundreds of times over. From a plant operator's perspective, proprietary libraries limit the availability of automation professionals who are familiar with the code, making it more difficult to support. Adopting open libraries can decrease cost for integrators, decrease risk for end users, and enable more successful automation projects.
+
+## History of Flintium
+Flintium is just one contribution to the growing list of open source automation libraries. It was inspired by projects like the [Siemens Open Library](https://openplclibrary.com/), and of course, the [Rockwell Automation Library of Process Objects](https://literature.rockwellautomation.com/idc/groups/literature/documents/pp/proces-pp008_-en-e.pdf). With Ignition v8, Inductive Automation began support for industry standard version control systems. As a result, there's a realistic possibility for broad collaboration on open-source industrial automation projects using social coding platforms like GitHub. Without these tools, it would be tough for projects like Flintium to get traction without a major sponsor.
+
+JLB Controls started developing Flintium at the beginning of 2020. It was initially used as a simulation and demo system for [pidbot](https://www.jlbcontrols.com/pidbot) - PID tuning module for Ignition. Flintium example windows include some of the process simulations created for Pidbot, which have been very useful for testing Flintium components (and great for PID tuning practice). Pidbot is still used in Flintium as a P_PIDE tuning faceplate, but a license isn't necessary, the module is fully functional in trial mode.
+
+## Contributing  
+Flintium needs community input to make it useful and successful. For information about how to contribute, please see the [Contributing](https://github.com/jlbcontrols/Flintium/wiki/Contributing) Wiki page.
+
+## Acknowledgements  
+Flintium would not be possible without world class automation products from Rockwell Automation, especially their powerful, intuitive, and dependable Logix platform, and Library of Process Objects, which they offer to their community at no cost. Flintium is built on Ignition SCADA from Inductive Automation, a team that has pushed the limits of SCADA, accelerated IT/OT convergence, and delights and inspires their community with an open, user-friendly approach. Flintium also got a big jump-start from the [FactoryPacks](https://inductiveautomation.com/exchange/113/overview) project, which served as a starting point for development of this library.
+
+Many thanks to the following people who have contributed code, or shared their expertise with this project:  
+* [Max Carritt](https://github.com/MaxCarritt)  
+* [Jamie Godbout](https://github.com/jgodboutPCS)  
+* [Tord van Delft](https://github.com/tord-v) 
