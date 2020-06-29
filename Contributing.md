@@ -35,7 +35,7 @@ Many Ignition project files are stored as binaries, so it can be difficult to me
 * List any existing project files (especially binaries) that will be impacted by your work. Update the list if it changes.
 * When you actually start working on the issue, write a comment "started work on this issue" to let other contributors know.
 * Try to avoid starting work on an issue that you won't have time to finish.
-* If you need to stop working on an issue, write a comment "stopped work on this issue" to allow others to work on the impacted files.
+* If you need to stop working on an issue, write a comment "stopped work on this issue" to allow others to work on the impacted files instead.
 * If your issue impacts a binary file that someone else is working on, coordinate with them, or avoid making changes to that file.
 * Be comfortable repeatedly asking and answering questions like "When do you think you'll be done with issue #123?", or "Do you still need file XYZ?".
 * Focus on improving template and code reuse. If a feature exists in multiple templates, create a feature template and re-use it. If there is a slight difference in the feature between templates, make the feature template configurable. That way, when a change to that feature is required, impact is limited to one template. Of course, this strategy needs to be weighed against flexibility and readability, but it is a particularly important consideration for this project.
@@ -71,7 +71,7 @@ If you'd like to contribute to this project and make it better, your help is ver
 * If your change includes updates to gateway resources (UDTs, instance tags, tag groups, roles, users), export them from Ignition to the appropriate files in your local repository.
 * Stage & commit your changes to _Your-Feature-Branch_. Do this when you are done with changes, or as you make smaller changes are made along the way. See more details in the "Staging and Committing" section below, but the basic commands are:  
 `git add PATH/TO/YOUR_CHANGED_FILE`   
-`git commit -m "description of what the change does to the code"`  
+`git commit -m "your commit message"`  
 
 ### Push to your fork
 * Push _Your-Feature-Branch_ to your fork on Github, the remote _origin_.  
@@ -108,10 +108,10 @@ The path is relative, so sometimes it may be easier to navigate to the folder wi
 **GOTCHA:** When you've completed your work, it sounds reasonable to run `git add .` in your repo's root folder to stage all your changes. Don't do that. Sometimes, Ignition updates files that you didn't make changes to. For instance, if I have _TemplateA_ and _TemplateB_ open, and make changes to _TemplateA_ only, and save the project, I will find changes to both _TemplateA_ and _TemplateB_ in my repository. Make sure you only stage _TemplateA_ files (and any other files that you intended to change).
 
 ### Using git status
-Use the `git status` command to check changes in your current branch. In Git Bash, unstaged changes will appear in red, and staged changes will appear in green. That way you can see and stage any changes you would like to add to your commit. Its also useful to check status before starting work to ensure your current branch is clean (no changes).
+Use the `git status` command to check for changes to your working files. In Git Bash, unstaged changes will appear in red, and staged changes will appear in green. It helps visualize changes when you are staging files to include in your commit. Its also useful to check status before starting work to ensure your working directory is clean (no changes).
 
 ### Ignition Files
-Ignition will save a resource (like a template) in a folder with multiple files. For instance, a template folder contains three (example below). You can treat the folder as a single unit. If you make any changes to _TemplateA_, just stage its folder, with any files that were updated.  
+Ignition will save a resource (like a template) in a folder with multiple files. Template folders contain three files (example below). You can treat the folder as a single unit. If you make a change to _TemplateA_, just run `git add PATH/TO/TemplateA`, which will stage any files that were updated.  
 `+-- TemplateA`  
 `|   +-- resource.json`  
 `|   +-- template.bin`  
@@ -119,7 +119,9 @@ Ignition will save a resource (like a template) in a folder with multiple files.
 
 ### Committing
 To commit any staged changes to your current branch, run  
-`git commit -m "description of what the change does to the code"`  
+`git commit -m "description of what the commit will do, when applied"`  
+
+Commit messages should be in the present tense. For example "add borders to TemplateA".
 
 ### Stage and commit example in Git Bash
 ![Stage and commit example in Git Bash](https://user-images.githubusercontent.com/46946127/85960410-2d428a80-b971-11ea-82de-6ebaa95e6dce.png)
