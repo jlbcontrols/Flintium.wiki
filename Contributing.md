@@ -119,7 +119,7 @@ Ignition will save a resource (like a template) in a folder with multiple files.
 `|   +-- thumbnail.png`  
 
 ### Committing
-To commit any staged changes to your current branch, run  
+To commit all staged changes to your current branch, run  
 `git commit -m "description of what the commit will do, when applied"`  
 
 Commit messages should be in the present tense. For example "add borders to TemplateA".
