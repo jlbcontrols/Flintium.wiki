@@ -22,7 +22,7 @@ JLB Controls started developing Flintium at the beginning of 2020. It was initia
 Flintium needs community input to make it useful and successful. For information about how to contribute, please see the [Contributing](https://github.com/jlbcontrols/Flintium/wiki/Contributing) Wiki page.
 
 ## Acknowledgements  
-Flintium would not be possible without world class automation products from Rockwell Automation, especially their powerful, intuitive, and dependable Logix platform, and Library of Process Objects, which they offer to their community at no cost. Flintium is built on Ignition SCADA from Inductive Automation, a team that has pushed the limits of SCADA, accelerated IT/OT convergence, and delights and inspires their community with an open, user-friendly approach. Flintium also got a big jump-start from the [FactoryPacks](https://inductiveautomation.com/exchange/113/overview) project, which served as a starting point for development of this library.
+Flintium would not be possible without Rockwell Automation's powerful and intuitive Logix platform, and their thoroughly tested, highly configurable Library of Process Objects, which they offer to their community at no cost. Flintium is built on Ignition SCADA from Inductive Automation, a team that has pushed the limits of SCADA, accelerated IT/OT convergence, and delights and inspires their community with an open, user-friendly approach. Flintium also got a big jump-start from the [FactoryPacks](https://inductiveautomation.com/exchange/113/overview) project, which served as a starting point for development of this library.
 
 Many thanks to the following people who have contributed code, or shared their expertise with this project:  
 * [Max Carritt](https://github.com/MaxCarritt)  
