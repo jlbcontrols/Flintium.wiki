@@ -17,16 +17,16 @@ Development tools are critically important to the project, and need attention. C
 Please share your ideas about how to organize this project, encourage more contributors, promote its use, and help this community succeed. Your contributions to this document are also appreciated. This is a first draft and needs community input.
 
 # Issues
-[Issues](https://github.com/jlbcontrols/Flintium/issues) are the primary way to collaborate on ideas and plan work on this project. Anyone who wants to help improve Flintium is welcome to create and comment on issues. 
-
-### Discussion Issues
-Feel free to create a "discussion" issue for any topic related to the Flintium library, workflow, community, etc. No strict rules other than being respectful and appropriate.
+[Issues](https://github.com/jlbcontrols/Flintium/issues) are the primary way to collaborate on ideas and plan work on this project. Anyone who wants to help improve Flintium is welcome to create and comment on issues. Labels are added to issues to easily sort and visualize the types of issues. You won't add the label, it will be added for you.
+    
+### Discussion 
+Feel free to create an issue to discuss any topic related to the Flintium library, workflow, community, etc. No strict rules other than being respectful and appropriate. These issues will be labeled: !["discussion"](https://user-images.githubusercontent.com/46946127/86167719-0e650500-bae5-11ea-99d4-e1c5a8a0d361.png) 
 
 ### Feature Issues
-New features should start as "discussion" issues to decide if/how they should be implemented. Once there is a clear path forward, a much more prescriptive "enhancement" issue typically gets created, which is used to plan the work.
+New features typically start as !["discussion"](https://user-images.githubusercontent.com/46946127/86167719-0e650500-bae5-11ea-99d4-e1c5a8a0d361.png) issues to decide if/how they should be implemented. Once there is a clear path forward, a much more prescriptive !["enhancement"](https://user-images.githubusercontent.com/46946127/86167964-73205f80-bae5-11ea-8388-31af43555fde.png) issue gets created, which is used to plan the work.
 
 ### Bug Issues
-Bug reports are submitted as issues with a "bug" label. When submitting a bug report, please be as descriptive as possible, and provide a screenshot of the problem if applicable.
+Report bugs by creating a new issue. Please be as descriptive as possible, and always provide a screenshot of the problem if applicable. These issues will be labeled: !["bug"](https://user-images.githubusercontent.com/46946127/86167631-e37ab100-bae4-11ea-996d-0e3c99bd5d47.png)  
 
 # Coordinating Work
 Many Ignition project files are stored as binaries, so it can be difficult to merge changes. For that reason, **it's best to avoid working on the same template, window, or other binary file, at the same time as another contributor.** With that in mind, here are some guidelines that will make coordination easier:
