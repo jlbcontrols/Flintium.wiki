@@ -70,7 +70,7 @@ If you'd like to contribute to this project and make it better, your help is ver
 * Test (we still need to work out how testing should be done).
 * Add or change the documentation as needed. Currently, the only documentation is the README.md and Wiki. The Wiki is located in a separate repository. If this is confusing enough for you already, don't worry about the Wiki.
 * If your change includes updates to gateway resources (UDTs, instance tags, tag groups, roles, users), export them from Ignition to the appropriate files in your local repository.
-* Stage & commit your changes to _Your-Feature-Branch_. Do this when you are done with changes, or as you make smaller changes are made along the way. See more details in the [Staging and Committing](https://github.com/jlbcontrols/Flintium/wiki/Contributing#staging-and-committing) section below, but the basic commands are:  
+* Stage & commit your changes to _Your-Feature-Branch_. Do this when you are done with changes, or as you make smaller changes along the way. See more details in the [Staging and Committing](https://github.com/jlbcontrols/Flintium/wiki/Contributing#staging-and-committing) section below, but the basic commands are:  
 `git add PATH/TO/YOUR_CHANGED_FILE`   
 `git commit -m "your commit message"`  
 
