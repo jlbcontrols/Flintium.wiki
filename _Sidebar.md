@@ -1,5 +1,7 @@
 **[Home](https://github.com/jlbcontrols/Flintium/wiki)**  
 
+**[Screenshots](https://github.com/jlbcontrols/Flintium/wiki#screenshots)**  
+
 **[Contributing](https://github.com/jlbcontrols/Flintium/wiki/Contributing)**  
 
 **[Faceplates](https://github.com/jlbcontrols/Flintium/wiki/Faceplates)**  
