@@ -20,7 +20,7 @@ Flintium is just one contribution to the growing list of open source automation 
 ### Enabling Flintium
 With Ignition v8, Inductive Automation began support for industry standard version control systems. As a result, there's a realistic possibility for broad collaboration on open-source industrial automation projects using social coding platforms like GitHub. Without these tools, it would be tough for projects like Flintium to get traction without a major sponsor.
 
-### Cataylst
+### Catalyst
 [JLB Controls](https://www.jlbcontrols.com/) started developing Flintium at the beginning of 2020. It was initially used as a simulation and demo system for [pidbot](https://www.jlbcontrols.com/pidbot) - PID tuning module for Ignition. Flintium example windows include some of the process simulations created for Pidbot, which have been very useful for testing Flintium components (and great for PID tuning practice). Pidbot is still used in Flintium as a P_PIDE tuning faceplate, but a license isn't necessary, the module is fully functional in trial mode.
 
 ### Name
