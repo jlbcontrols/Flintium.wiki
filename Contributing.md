@@ -2,9 +2,7 @@ Thank you for considering contributing to Flintium! Here are some of the many wa
 
 # Ways to Contribute
 ### Participating in discussions, answering questions
-Please comment on issues (or create your own) to help guide this project in the right direction. Start by introducing yourself on the [Intro](https://github.com/jlbcontrols/Flintium/issues/6) issue!  
-
-See more information about issues in the [Issues Section](https://github.com/jlbcontrols/Flintium/wiki/Contributing#issues) below.  
+Help guide this project in the right direction by participating in discussions on the [Issues Page](https://github.com/jlbcontrols/Flintium/issues). Start by introducing yourself on the [Intro Issue](https://github.com/jlbcontrols/Flintium/issues/6)!
 ### Writing tutorials or examples
 This project needs instructional content to help others get up to speed. Any format is welcome, but Flintium Wiki contributions are especially appreciated!
 ### Working on the workflow
