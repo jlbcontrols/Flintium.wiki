@@ -3,7 +3,7 @@ The Flintium library includes templates called "Display Objects". Display Object
 # Display Object Types
 There are two styles of display objects in the Flintium library, "Graphic Style" and "Block Style".
 
-### Graphic Style
+## Graphic Style
 The template instances shown below are Graphic Style. Although there appears to be many variations, each template is either a "GenericVertFlow", or "GenericHorizFlow" template instance. The GenericVertFlow template is used when process flow lines need to be drawn vertically, and the GenericHorizFlow template makes room for horizontal flow lines.  
 
 The graphic style templates use properties to further customize the appearance: 
@@ -16,7 +16,7 @@ Each UDT that is compatible with graphic style templates includes a top-level fo
 
 ![Graphic Style Template Examples](https://user-images.githubusercontent.com/46946127/84944200-4195a600-b09a-11ea-9008-1c7840d3ec18.png)
 
-### Block Style
+## Block Style
 The Block Style display object templates are created for a specific UDT. Example instances are shown below for P_AIn and P_PIDE UDTs. The Block Style templates only have one property:
 * `instancePath` (path to the UDT instance for the device being displayed)
 
