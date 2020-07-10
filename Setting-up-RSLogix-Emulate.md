@@ -1,5 +1,5 @@
 ## Connecting Ignition with Studio 5000 Emulate
-The following procedure only works with Emulate v32, and has been tested using Windows 10. Problems have been reported when using Windows 7.  For Emulate versions less than v32, it is possible to connect Ignition with Emulate using FactoryTalk Linx Gateway as an OPC-UA Server, as demonstrated [here](https://godboutpcs.com/blog/f/ignition-tips-tricks-and-cheats).
+The following procedure works with Emulate v32, and Windows 10. Problems have been reported when using Windows 7. For Emulate versions less than v32, it is possible to connect Ignition with Emulate using FactoryTalk Linx Gateway as an OPC-UA Server, as demonstrated [here](https://godboutpcs.com/blog/f/ignition-tips-tricks-and-cheats).
 
 * Install Studio 5000 Logix Emulate v32.  In Slot 2, create a "Emulate 5570 Controller". The default configuration settings may be used.  
 ![image](https://user-images.githubusercontent.com/46946127/84266469-5e017380-aad9-11ea-94a9-cbd9169e9946.png)  
