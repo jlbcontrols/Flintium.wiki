@@ -18,4 +18,4 @@ This Wiki page walks through the process of exporting and importing the UDTs inc
 
 ![ExportImportTags Tool, Export Example, FlintiumTypes Selected](https://user-images.githubusercontent.com/46946127/85634843-4544a200-b631-11ea-98ae-1b9dde786a5e.png)
 
-* Click the "Export" button. When prompted, select the "flintium-tags" folder located in your Git repository. The tool will overwrite or create a new folder in your repository, "flintium-tags/FlintiumTypes".  
+* Click the "Export" button. When prompted, select the "gw-resources/tags/types" folder located in your Git repository. The tool will overwrite or create a new folder in your repository, "gw-resources/tags/types/FlintiumTypes".  
