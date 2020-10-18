@@ -1,3 +1,5 @@
+This article is for users who want to import the latest version of Flintium UDTs from the files in this repository, or use version control for Flintium UDTs. If you restored Flintium from Gateway backup, and do not want version control, you can disregard this article.
+
 Flintium's UDTs are stored in a file structure similar to the Tag Tree that is used in the Ignition designer. Using separate files for each node is helpful when merging changes. The UDTs are exported and imported using a tool located on a Flintium project window: Flintium/Administration/ExportImportTags.
 
 It's possible to use the ExportImportTag window to store any type of Ignition tag in this format, however, we have opted not to use it for Flintium's example instance tags. Diffing and merging instance tags is not critical in this project, so they are saved in the standard json format to avoid creating a very large number of folders.  
